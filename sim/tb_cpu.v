@@ -245,7 +245,7 @@ module tb_cpu;
     // ---------------------------------------------------------------------
     // Set-up
     // ---------------------------------------------------------------------
-    reg [1023:0] text_file, data_file, trace_file, out_file, stats_file;
+    reg [8*1024-1:0] text_file, data_file, trace_file, out_file, stats_file;  // paths up to 1 KiB (temp dirs can be long)
     integer text_words, data_words;
 
     initial begin
